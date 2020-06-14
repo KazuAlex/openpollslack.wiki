@@ -36,9 +36,9 @@ Fill the fields :
 
 Once done, you will be redirected to your app "Basic Information"
 
-Expand the "Add features and functionnality" and activate :
+Expand the "Add features and functionality" and activate :
 - Interactive Components
-- Slack Commands
+- Slash Commands
 - Bots
 - Permissions
 
@@ -48,6 +48,7 @@ Activate it with the On/Off button.
 Fill the `Request URL` with `https://YOURHOSTNAME/slack/actions`. Replace `YOURHOSTNAME` with yours. Mine is `https://api.openpoll.slack.alcor.space/slack/actions`. Keep `/slack/actions` at the end !
 
 #### Shortcut (optional, but useful to your users)
+
 Create a new shortcut by clicking on `Create New Shortcut`, select `Global` and click on `Next` button.
 Fill the next fields : 
 - Name: what you want, but this will appear in slack's shortcut. Mine is "Create new poll"
@@ -55,6 +56,14 @@ Fill the next fields :
 - Callback ID: fill with `open_modal_new`. Keep the same, this is use into the app's code.
 
 Now, click on "Create".
-Once your shortcut created, click on "Save Changes"
+Once your shortcut created, click on "Save Changes" and go back to "Basic Information"
 
-### Slack Commands
+### Bots
+
+This step is required to activate "Slash Commands".
+
+Inside the "Basic Information" page, click on "Bots" under "Add features and functionality".
+
+In this step, i have deactivated "Messages Tab". Nothing to use it are really implemented in this app.
+
+To work, the app need a token you will generate from "OAuth & Permissions" page. Find "OAuth & Permissions" page link in this page or inside the left menu.
