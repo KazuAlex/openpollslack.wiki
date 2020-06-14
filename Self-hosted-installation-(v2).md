@@ -1,5 +1,11 @@
 # Self hosted installation guide
 
+## Requirements
+
+Yo use the app you will configure, you need two things:
+- a server (this can be a raspberry at your home or a dedicated server in any provider you want) that can access to internet
+- a domain name with https certificate. Maybe that work with http, but you can generate free certificates with [Let's Encrypt](https://letsencrypt.org/). This is more secure. You also can use [No-IP Hostname](https://www.noip.com/support/knowledgebase/how-to-configure-your-no-ip-hostname/).
+
 ## Get the code
 
 Firstly you need to get the source code.
@@ -29,3 +35,26 @@ Fill the fields :
 - Development Slack Workspace : you need to choose a workspace to develop your app or test it before publishing
 
 Once done, you will be redirected to your app "Basic Information"
+
+Expand the "Add features and functionnality" and activate :
+- Interactive Components
+- Slack Commands
+- Bots
+- Permissions
+
+### Interactive Components
+
+Activate it with the On/Off button.
+Fill the `Request URL` with `https://YOURHOSTNAME/slack/actions`. Replace `YOURHOSTNAME` with yours. Mine is `https://api.openpoll.slack.alcor.space/slack/actions`. Keep `/slack/actions` at the end !
+
+#### Shortcut (optional, but useful to your users)
+Create a new shortcut by clicking on `Create New Shortcut`, select `Global` and click on `Next` button.
+Fill the next fields : 
+- Name: what you want, but this will appear in slack's shortcut. Mine is "Create new poll"
+- Short Description: what you to describe your shortcut. Mine is "Create a new poll from modal"
+- Callback ID: fill with `open_modal_new`. Keep the same, this is use into the app's code.
+
+Now, click on "Create".
+Once your shortcut created, click on "Save Changes"
+
+### Slack Commands
