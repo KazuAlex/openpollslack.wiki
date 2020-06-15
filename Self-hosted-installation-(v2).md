@@ -76,3 +76,18 @@ Fill the next fields:
 - Short Description: Describe the command here. Mine is simply "Create a poll"
 - Usage Hint: Give hint to user. Mine is `"What is you favourite color ?" "Red" "Green" "Blue" "Yellow"`
 - Escape channels, users, and links sent to your app: I've not ticked the box. No usage required in the app.
+
+### Permissions
+
+Inside the "Basic Information" page, click on "Premissions" under "Add features and functionality" or find the "OAuth & Permissions" entry in left menu.
+
+Firstly, click on "Add New Redirect URL". Fill it with `https://YOURHOSTNAME/slack/oauth_redirect` and replace `YOURHOSTNAME` with yours. Mine is `https://api.openpoll.dev.slack.alcor.space/slack/oauth_redirect`.
+Then click on "Add" button.
+
+Under "Scopes" section and "Bot Token Scopes" subsection, click on "Add an OAuth Scope".
+Then, add theses scopes :
+- app_mentions:read
+- chat:write
+- chat:write.public
+
+Also, but optional, in the "Restrict API Token Usage" section, you can add your server IP address to restrict api usage.
