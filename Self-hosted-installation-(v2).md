@@ -23,7 +23,6 @@ Then, you need to edit the config values :
 - `help_link`: a link to provide help to use the poll
 - `client_id`: a value provided by slack (we will see it later)
 - `client_secret`: another value provided by slack (see later)
-- `token`: a value provided by slack again
 - `signing_secret`: another value provided by slack again
 
 ## Create an app into slack
@@ -50,7 +49,7 @@ Fill the `Request URL` with `https://YOURHOSTNAME/slack/actions`. Replace `YOURH
 #### Shortcut (optional, but useful to your users)
 
 Create a new shortcut by clicking on `Create New Shortcut`, select `Global` and click on `Next` button.
-Fill the next fields : 
+Fill the next fields: 
 - Name: what you want, but this will appear in slack's shortcut. Mine is "Create new poll"
 - Short Description: what you to describe your shortcut. Mine is "Create a new poll from modal"
 - Callback ID: fill with `open_modal_new`. Keep the same, this is use into the app's code.
@@ -66,4 +65,14 @@ Inside the "Basic Information" page, click on "Bots" under "Add features and fun
 
 In this step, i have deactivated "Messages Tab". Nothing to use it are really implemented in this app.
 
-To work, the app need a token you will generate from "OAuth & Permissions" page. Find "OAuth & Permissions" page link in this page or inside the left menu.
+### Slash Commands
+
+Inside the "Basic Information" page, click on "Slash Commands" under "Add features and functionality".
+
+In this page, click on "Create New Command"
+Fill the next fields:
+- Command: The name of the command inside slack. Mine is "/openpoll"
+- Request URL: Fill with `https://YOURHOSTNAME/slack/commands` and replace `YOURHOSTNAME` with yours. Mine is `https://api.openpoll.dev.slack.alcor.space/slack/commands`
+- Short Description: Describe the command here. Mine is simply "Create a poll"
+- Usage Hint: Give hint to user. Mine is `"What is you favourite color ?" "Red" "Green" "Blue" "Yellow"`
+- Escape channels, users, and links sent to your app: I've not ticked the box. No usage required in the app.
