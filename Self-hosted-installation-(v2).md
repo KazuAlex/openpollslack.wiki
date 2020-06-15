@@ -5,6 +5,8 @@
 Yo use the app you will configure, you need two things:
 - a server (this can be a raspberry at your home or a dedicated server in any provider you want) that can access to internet
 - a domain name with https certificate. Maybe that work with http, but you can generate free certificates with [Let's Encrypt](https://letsencrypt.org/). This is more secure. You also can use [No-IP Hostname](https://www.noip.com/support/knowledgebase/how-to-configure-your-no-ip-hostname/).
+- [Node.js®](https://nodejs.org/fr/) >= 12
+- [npm](https://www.npmjs.com/) >= 6 or [yarn](https://yarnpkg.com/)
 
 ## Get the code
 
@@ -13,6 +15,22 @@ Go back to the root repository page and click on `Clone or download`.
 
 Clone method require `git` installed on your server.
 Download method require `zip` installed on your server. You can also unzip it on your host machine and rsync the files or drop it into a ftp.
+
+## Install dependencies
+
+To install dependencies, run `npm install` or `yarn install`. That's all.
+
+## Run the app
+
+You have many way to run the app.
+Basically, you can run `node index.js`. But if you leave your shell, your app stop working.
+Prefer use package like [pm2](https://pm2.keymetrics.io/):
+- `pm2 start index.js` to run your app
+- `pm2 list` to list running node apps
+- `pm2 show ID` (`ID` is provided by previous command`) to monitor your app
+- `pm2 stop ID` to stop the app
+- `pm2 restart ID` to restart the app
+- `pm2 del ID` to delete your app from pm2
 
 ## Configuration
 
