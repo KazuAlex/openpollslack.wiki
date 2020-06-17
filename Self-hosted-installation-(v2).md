@@ -23,7 +23,7 @@ To install dependencies, run `npm install` or `yarn install`. That's all.
 ## Run the app
 
 You have many way to run the app.
-Basically, you can run `node index.js`. But if you leave your shell, your app stop working.
+Basically, you can use `node index.js`. But if you leave your shell, your app stop working.
 Prefer use package like [pm2](https://pm2.keymetrics.io/):
 - `pm2 start index.js` to run your app
 - `pm2 list` to list running node apps
@@ -42,6 +42,9 @@ Then, you need to edit the config values :
 - `client_id`: a value provided by slack (we will see it later)
 - `client_secret`: another value provided by slack (see later)
 - `signing_secret`: another value provided by slack again
+- `state_secret`: a secret state passed to slack. Please update it with random string or what you want.
+- `oauth_success`: at the end of oauth flow, to register your app in workspace, the user will be redirected to this page if the registration succeeds
+- `oauth_failure`: at the end of oauth flow, to register your app in workspace, the user will be redirected to this page if the registration failed
 
 ## Create an app into slack
 
