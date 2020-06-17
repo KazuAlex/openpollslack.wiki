@@ -104,8 +104,7 @@ Then click on "Add" button.
 
 Under "Scopes" section and "Bot Token Scopes" subsection, click on "Add an OAuth Scope".
 Then, add theses scopes :
-- app_mentions:read
-- chat:write
-- chat:write.public
+- `chat:write` : requested by next scope
+- `chat:write.public` : to write in the workspace channels
 
 Also, but optional, in the "Restrict API Token Usage" section, you can add your server IP address to restrict api usage.
