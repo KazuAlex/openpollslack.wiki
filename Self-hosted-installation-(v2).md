@@ -111,3 +111,5 @@ Then, add theses scopes :
 - `chat:write.public` : to write in the workspace channels
 
 Also, but optional, in the "Restrict API Token Usage" section, you can add your server IP address to restrict api usage.
+
+## Web page
